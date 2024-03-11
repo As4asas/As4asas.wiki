@@ -1,0 +1,4 @@
+Welcome to the As4asas wiki!
+## ### ### ## # 1. #+BEGIN_QUOTE
+=****=
+#+END_QUOTE
